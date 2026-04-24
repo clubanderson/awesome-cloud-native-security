@@ -282,6 +282,7 @@ Note:
 - [kubescape - kubescape is the first tool for testing if Kubernetes is deployed securely as defined in Kubernetes Hardening Guidance by to NSA and CISA](https://github.com/armosec/kubescape)
 - [veinmind-tools](https://github.com/chaitin/veinmind-tools)
 - [cnspec - cloud-native security and policy project](https://cnspec.io)
+- [KubeStellar Console - AI-powered multi-cluster Kubernetes dashboard with compliance dashboards, CNCF security integrations (Kyverno, Falco, OPA/Gatekeeper), and real-time observability across edge and cloud clusters](https://github.com/kubestellar/console)
 
 ## 3 Incidents
 
